@@ -9,9 +9,9 @@ describe('About', () => {
     expect(html).toContain('Свіжі овочі з власних теплиць щодня.')
   })
 
-  it('містить зображення https://placehold.co/600x400 з описом «Теплиця зі свіжими овочами»', () => {
+  it('містить зображення https://images.unsplash.com/photo-1772187633909-d5f59071cbf2?w=1200 з описом «Теплиця зі свіжими овочами»', () => {
     const html = renderToStaticMarkup(<About />)
-    expect(html).toContain('https://placehold.co/600x400')
+    expect(html).toContain('https://images.unsplash.com/photo-1772187633909-d5f59071cbf2?w=1200')
     expect(html).toContain('Теплиця зі свіжими овочами')
   })
 })
